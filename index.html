@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishal Vyas | Customer Support & Technical Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --bg-main: #1f1f1f;
+      --bg-card: #282828;
+      --bg-card-hover: #303030;
+      --border-subtle: #383838;
+      --accent-yellow: #f5c518;
+      --accent-yellow-soft: rgba(245, 197, 24, 0.12);
+      --text-white: #ffffff;
+      --text-light: #d6d6d6;
+      --text-muted: #9e9e9e;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --transition: all 0.28s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-light);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    /* NAVBAR */
+    header {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 28px 24px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.35rem;
+      cursor: pointer;
+    }
+
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-yellow);
+      color: #1f1f1f;
+      font-weight: 700;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand strong {
+      color: var(--text-white);
+      font-weight: 700;
+    }
+
+    .brand em {
+      color: var(--text-light);
+      font-style: normal;
+      font-weight: 300;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 6px 2px;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    nav button:hover,
+    nav button.active {
+      color: var(--text-white);
+    }
+
+    nav button.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--accent-yellow);
+      border-radius: 2px;
+    }
+
+    /* MAIN CONTAINER */
+    main {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 24px;
+      flex: 1;
+    }
+
+    .page-section {
+      display: none;
+      animation: fadeIn 0.35s ease;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* SECTION HEADINGS WITH DUAL-TONE UNDERLINE */
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 4px;
+    }
+
+    .section-header .subtitle {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--text-white);
+      display: inline-block;
+      margin-bottom: 24px;
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    .section-title::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--border-subtle);
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 38px;
+      height: 2px;
+      background: var(--accent-yellow);
+    }
+
+    /* ABOUT / HERO SECTION */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      padding: 28px 0 48px;
+    }
+
+    .avatar-ring {
+      flex-shrink: 0;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      padding: 10px;
+      background: var(--bg-card);
+      border: 2px solid var(--border-subtle);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .avatar-placeholder {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2e2e2e 0%, #1a1a1a 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-yellow);
+      font-size: 3.5rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .hero-content .role-tag {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      font-weight: 400;
+      margin-bottom: 6px;
+    }
+
+    .hero-content h1 {
+      font-size: 2.75rem;
+      font-weight: 700;
+      color: var(--text-white);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero-content p {
+      font-size: 0.96rem;
+      color: var(--text-light);
+      max-width: 650px;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      padding: 11px 26px;
+      border-radius: 30px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--bg-card);
+      color: var(--text-white);
+      border: 2px solid var(--accent-yellow);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-yellow);
+      color: #1f1f1f;
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-white);
+      border: 2px solid var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-white);
+    }
+
+    /* WHAT I DO GRID */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-3px);
+    }
+
+    .service-icon {
+      font-size: 1.8rem;
+      color: var(--accent-yellow);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .service-card h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text-white);
+      margin-bottom: 6px;
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* RESUME TIMELINE & SKILLS */
+    .resume-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 40px;
+    }
+
+    .timeline {
+      border-left: 2px solid var(--border-subtle);
+      padding-left: 24px;
+      margin-left: 8px;
+      margin-bottom: 36px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 28px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -31px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bg-main);
+      border: 2px solid var(--accent-yellow);
+    }
+
+    .timeline-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--accent-yellow);
+      background: var(--accent-yellow-soft);
+      border: 1px solid rgba(245, 197, 24, 0.35);
+      padding: 2px 12px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+
+    .timeline-org {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-left: 8px;
+    }
+
+    .timeline-item h3 {
+      font-size: 1.06rem;
+      font-weight: 600;
+      color: var(--text-white);
+      margin-bottom: 6px;
+    }
+
+    .timeline-item ul {
+      padding-left: 18px;
+      color: var(--text-light);
+      font-size: 0.88rem;
+    }
+
+    .timeline-item ul li {
+      margin-bottom: 5px;
+    }
+
+    .skills-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      background: var(--bg-main);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-light);
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 20px;
+      transition: var(--transition);
+    }
+
+    .skill-tag:hover {
+      border-color: var(--accent-yellow);
+      color: var(--accent-yellow);
+    }
+
+    .cert-list {
+      list-style: none;
+    }
+
+    .cert-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.9rem;
+    }
+
+    .cert-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .cert-list strong {
+      display: block;
+      color: var(--text-white);
+      font-weight: 500;
+    }
+
+    .cert-list span {
+      color: var(--accent-yellow);
+      font-size: 0.8rem;
+    }
+
+    /* PORTFOLIO / CASE HIGHLIGHTS */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      background: none;
+      border: 1px solid transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      padding: 6px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      color: var(--accent-yellow);
+      border-color: var(--accent-yellow);
+      background: var(--accent-yellow-soft);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-yellow);
+    }
+
+    .project-category {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent-yellow);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .project-card h3 {
+      font-size: 1.08rem;
+      color: var(--text-white);
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .project-meta {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .contact-card:hover {
+      border-color: var(--accent-yellow);
+      transform: translateY(-3px);
+    }
+
+    .contact-card i {
+      font-size: 1.9rem;
+      color: var(--accent-yellow);
+      margin-bottom: 14px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.05rem;
+      color: var(--text-white);
+      margin-bottom: 4px;
+    }
+
+    .contact-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .contact-form {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      max-width: 720px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      background: var(--bg-main);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 12px 16px;
+      color: var(--text-white);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--accent-yellow);
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+      margin-bottom: 16px;
+    }
+
+    /* FOOTER */
+    footer {
+      width: 100%;
+      max-width: 1140px;
+      margin: 24px auto 0;
+      padding: 22px 24px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .social-links a:hover {
+      color: var(--accent-yellow);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .services-grid,
+      .resume-grid,
+      .portfolio-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="brand" onclick="switchTab('about')">
+      <div class="brand-badge">V</div>
+      <div><strong>Vishal</strong> <em>Vyas</em></div>
+    </div>
+    <nav>
+      <ul>
+        <li><button class="nav-btn active" data-target="about" onclick="switchTab('about')">About</button></li>
+        <li><button class="nav-btn" data-target="resume" onclick="switchTab('resume')">Resume</button></li>
+        <li><button class="nav-btn" data-target="portfolio" onclick="switchTab('portfolio')">Portfolio</button></li>
+        <li><button class="nav-btn" data-target="contact" onclick="switchTab('contact')">Contact</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== ABOUT TAB ==================== -->
+    <section id="about" class="page-section active">
+      <div class="hero">
+        <div class="avatar-ring">
+          <div class="avatar-placeholder">VV</div>
+        </div>
+        <div class="hero-content">
+          <div class="role-tag">Senior Associate at Tech Mahindra | Ex-Amazon | McKinsey Forward Alumni</div>
+          <h1>Vishal Vyas</h1>
+          <p>
+            Dynamic and results-driven Customer Support and Technical Specialist based in Hyderabad, India, with extensive experience in multichannel assistance, complex incident troubleshooting, and AI data annotation quality control. Proven track record of elevating CSAT scores, reducing Mean Time to Resolution (MTTR), and upholding rigorous SLA standards across high-volume enterprise environments.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="switchTab('resume')">
+              <i class="fa-solid fa-file-lines"></i> View Resume
+            </button>
+            <button class="btn btn-secondary" onclick="switchTab('contact')">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title">What I Do</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+          <div>
+            <h3>Technical Support &amp; Troubleshooting</h3>
+            <p>End-to-end technical diagnostics, log analysis, and root-cause resolution across voice, chat, and email channels to maximize First-Contact Resolution (FCR).</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div>
+            <h3>Incident &amp; Escalation Management</h3>
+            <p>Handling high-priority account security events, subscription billing anomalies, order lifecycles, and cross-functional vendor SLA tracking.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+          <div>
+            <h3>AI Data Annotation &amp; Quality Control</h3>
+            <p>Quality assurance, compliance audits, and dataset validation for computer vision and machine learning pipelines to improve AI model accuracy.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div>
+            <h3>CX Strategy &amp; Process Optimization</h3>
+            <p>Streamlining CRM workflows and enforcing data integrity standards to consistently elevate Customer Satisfaction (CSAT) and reduce MTTR.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME TAB ==================== -->
+    <section id="resume" class="page-section">
+      <div class="section-header">
+        <h1>Resume</h1>
+        <div class="subtitle">4+ Years of Experience in Technical Support, CX &amp; Quality Operations</div>
+      </div>
+
+      <div class="resume-grid">
+        <div>
+          <h2 class="section-title">Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-badge">Nov 2025 – Present</span>
+              <span class="timeline-org">Tech Mahindra • Hyderabad, India</span>
+              <h3>Senior Associate</h3>
+              <ul>
+                <li>Direct end-to-end technical troubleshooting and comprehensive user support in high-volume environments, consistently meeting strict SLA and compliance standards.</li>
+                <li>Perform cross-functional root-cause analysis for complex customer inquiries, elevating CSAT scores and operational efficiency.</li>
+                <li>Enforce rigorous quality assurance, data integrity, and compliance protocols across evolving technical workflows.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-badge">Sep 2024 – Mar 2025</span>
+              <span class="timeline-org">Amazon</span>
+              <h3>Virtual Customer Service Associate</h3>
+              <ul>
+                <li>Delivered technical support and interaction management for complex escalations, order lifecycles, financial adjustments, and vendor SLA tracking.</li>
+                <li>Utilized advanced CRM systems and diagnostic telemetry to significantly reduce Mean Time to Resolution (MTTR) while sustaining high QA ratings.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-badge">Nov 2023 – Dec 2023</span>
+              <span class="timeline-org">Sutherland</span>
+              <h3>Associate – Account Management</h3>
+              <ul>
+                <li>Resolved account security events, subscription billing anomalies, and transactional inquiries end-to-end.</li>
+                <li>Applied structured technical troubleshooting methodologies to restore account accessibility and strengthen customer retention.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-badge">Jan 2023 – Aug 2023</span>
+              <span class="timeline-org">iMerit Technology</span>
+              <h3>Senior Annotator</h3>
+              <ul>
+                <li>Executed technical troubleshooting and dataset quality control for computer vision and data annotation projects to optimize ML/AI model accuracy.</li>
+                <li>Conducted compliance audits, content verification, and real-time policy enforcement.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-badge">Jul 2021 – May 2022</span>
+              <span class="timeline-org">Teleperformance</span>
+              <h3>Customer Service Associate</h3>
+              <ul>
+                <li>Delivered front-line technical troubleshooting, systematic log analysis, and escalation tracking for core digital services to drive First-Contact Resolution (FCR).</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2 class="section-title">Education</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-badge">Undergraduate</span>
+              <span class="timeline-org">Masterji Degree &amp; PG College</span>
+              <h3>Bachelor of Business Administration (BBA)</h3>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-badge">10+2</span>
+              <span class="timeline-org">SR Junior College</span>
+              <h3>Intermediate (Maths, Physics, Chemistry)</h3>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-badge">Secondary</span>
+              <span class="timeline-org">SPR School of Excellence</span>
+              <h3>Secondary School Certificate (SSC)</h3>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Core Skills</h2>
+          <div class="skills-card">
+            <div class="skill-tags">
+              <span class="skill-tag">Technical Support &amp; Troubleshooting</span>
+              <span class="skill-tag">Multichannel Support (Voice, Chat, Email)</span>
+              <span class="skill-tag">Customer Experience (CX)</span>
+              <span class="skill-tag">Root-Cause Analysis</span>
+              <span class="skill-tag">Incident &amp; Case Resolution</span>
+              <span class="skill-tag">Quality Assurance (QA) &amp; Compliance</span>
+              <span class="skill-tag">CRM &amp; Ticketing Systems</span>
+              <span class="skill-tag">Data Annotation &amp; AI QC</span>
+              <span class="skill-tag">Process Optimization</span>
+              <span class="skill-tag">SLA Adherence &amp; Escalations</span>
+            </div>
+          </div>
+
+          <h2 class="section-title">Courses &amp; Certifications</h2>
+          <div class="skills-card">
+            <ul class="cert-list">
+              <li>
+                <strong>McKinsey.org Forward Program</strong>
+                <span>McKinsey &amp; Company • Alumni</span>
+              </li>
+              <li>
+                <strong>Foundations of Digital Marketing and E-commerce</strong>
+                <span>Coursera</span>
+              </li>
+              <li>
+                <strong>be10X AI Tools Workshop Certificate</strong>
+                <span>House of Edtech</span>
+              </li>
+            </ul>
+          </div>
+
+          <h2 class="section-title">Languages</h2>
+          <div class="skills-card">
+            <div class="skill-tags">
+              <span class="skill-tag">English (Professional)</span>
+              <span class="skill-tag">Hindi (Native / Bilingual)</span>
+              <span class="skill-tag">Rajasthani (Native / Bilingual)</span>
+              <span class="skill-tag">Telugu (Limited Working)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO / IMPACT HIGHLIGHTS TAB ==================== -->
+    <section id="portfolio" class="page-section">
+      <div class="section-header">
+        <h1>Portfolio</h1>
+        <div class="subtitle">Domain Expertise, Operational Impact &amp; Certifications</div>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+        <button class="filter-btn" onclick="filterProjects('support', this)">Technical Support</button>
+        <button class="filter-btn" onclick="filterProjects('ai', this)">AI &amp; Data QA</button>
+        <button class="filter-btn" onclick="filterProjects('leadership', this)">Leadership &amp; Programs</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="project-card" data-category="support">
+          <div>
+            <div class="project-category">Enterprise Support • Tech Mahindra</div>
+            <h3>High-Volume SLA &amp; Root-Cause Operations</h3>
+            <p>Leading end-to-end technical troubleshooting and cross-functional root-cause analysis for enterprise users, maintaining strict SLA adherence and compliance.</p>
+          </div>
+          <div class="project-meta">
+            <span>CRM • Diagnostics • QA</span>
+            <span>2025 – Present</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="support">
+          <div>
+            <div class="project-category">E-Commerce Escalations • Amazon</div>
+            <h3>MTTR Reduction &amp; Telemetry Diagnostics</h3>
+            <p>Managed complex order lifecycles, vendor SLA tracking, and financial adjustments using diagnostic telemetry to cut Mean Time to Resolution while sustaining top QA scores.</p>
+          </div>
+          <div class="project-meta">
+            <span>Telemetry • Escalations</span>
+            <span>2024 – 2025</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="ai">
+          <div>
+            <div class="project-category">Computer Vision &amp; ML • iMerit</div>
+            <h3>AI Dataset Quality Control &amp; Audits</h3>
+            <p>Performed multi-tier dataset quality assurance, policy compliance audits, and edge-case troubleshooting for computer vision models to boost training accuracy.</p>
+          </div>
+          <div class="project-meta">
+            <span>Computer Vision • Data QC</span>
+            <span>2023</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="leadership">
+          <div>
+            <div class="project-category">Executive Learning • McKinsey &amp; Company</div>
+            <h3>McKinsey.org Forward Program</h3>
+            <p>Completed McKinsey's structured capability-building program focused on adaptable problem-solving, digital collaboration, and agile workplace leadership.</p>
+          </div>
+          <div class="project-meta">
+            <span>Problem Solving • Strategy</span>
+            <span>Alumni</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="support">
+          <div>
+            <div class="project-category">Account Security • Sutherland</div>
+            <h3>Account Recovery &amp; Billing Resolution</h3>
+            <p>Handled sensitive account security incidents and subscription billing anomalies, restoring customer access and trust through structured verification workflows.</p>
+          </div>
+          <div class="project-meta">
+            <span>Security • Account Ops</span>
+            <span>2023</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="leadership">
+          <div>
+            <div class="project-category">Digital &amp; AI Productivity</div>
+            <h3>AI Tools &amp; Digital E-Commerce Foundations</h3>
+            <p>Certified in AI workflow productivity (be10X) and Digital Marketing &amp; E-Commerce fundamentals (Coursera) to modernize customer operations.</p>
+          </div>
+          <div class="project-meta">
+            <span>AI Tools • E-Commerce</span>
+            <span>Certified</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT TAB ==================== -->
+    <section id="contact" class="page-section">
+      <div class="section-header">
+        <h1>Contact</h1>
+        <div class="subtitle">Get In Touch</div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Hyderabad</h3>
+          <p>Telangana, India</p>
+        </div>
+
+        <a href="tel:+919885562230" class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <h3>(+91) 98855 62230</h3>
+          <p>Call or WhatsApp</p>
+        </a>
+
+        <a href="mailto:vyasvishal6@gmail.com" class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>vyasvishal6@gmail.com</h3>
+          <p>Mail me anytime</p>
+        </a>
+      </div>
+
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <h2 class="section-title">Send a Message</h2>
+        <div class="form-row">
+          <input type="text" id="senderName" placeholder="Full Name" required />
+          <input type="email" id="senderEmail" placeholder="Email Address" required />
+        </div>
+        <textarea id="senderMessage" placeholder="Your Message..." required></textarea>
+        <button type="submit" class="btn btn-primary">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/vyasvishal6" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:vyasvishal6@gmail.com">Email</a>
+      <a href="tel:+919885562230">Phone</a>
+    </div>
+    <div>© 2026 All Rights Reserved Vishal Vyas.</div>
+  </footer>
+
+  <script>
+    function switchTab(tabId) {
+      document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+
+      document.getElementById(tabId).classList.add('active');
+      document.querySelector(`.nav-btn[data-target="${tabId}"]`).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.project-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value;
+      const email = document.getElementById('senderEmail').value;
+      const msg = document.getElementById('senderMessage').value;
+      window.location.href = `mailto:vyasvishal6@gmail.com?subject=Portfolio Inquiry from ${encodeURIComponent(name)}&body=${encodeURIComponent(msg + '\n\nFrom: ' + name + ' (' + email + ')')}`;
+    }
+  </script>
+</body>
+</html>
